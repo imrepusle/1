@@ -11,7 +11,7 @@
       "urlPattern": "https://ysfw.mot.gov.cn/NetRoadCGSS-web/information/query",
       "urlMatch": "origin-path",
       "subType": "click-select",
-      "selector": ".verify-img-panel",
+      "selector": ".verifybox",
       "solveDelayMs": 800,
       "retryMs": 2500,
       "maxWaitMs": 15000
