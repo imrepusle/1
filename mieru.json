@@ -1,7 +1,7 @@
 {
   "name": "交通运输部政务服务平台验证码规则",
   "description": "ysfw.mot.gov.cn NetRoadCGSS-web 信息查询页文字点选验证码规则",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "your-name",
   "updatedAt": 1764547200000,
 
@@ -12,9 +12,9 @@
       "urlMatch": "origin-path",
       "subType": "click-select",
       "selector": ".verifybox",
-      "solveDelayMs": 800,
-      "retryMs": 2500,
-      "maxWaitMs": 15000
+      "solveDelayMs": 1500,
+      "retryMs": 3000,
+      "maxWaitMs": 20000
     }
   },
 
